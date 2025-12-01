@@ -1,0 +1,92 @@
+export const subjects = [
+  {
+    key: "tanach",
+    titleHe: "תנ״ך",
+    titleEn: "Bible Studies",
+    image: "/subjects/tanach.jpg",
+  },
+  {
+    key: "ivrit",
+    titleHe: "עברית",
+    titleEn: "Hebrew Language",
+    image: "/subjects/ivrit.jpg",
+  },
+  {
+    key: "safrut",
+    titleHe: "ספרות",
+    titleEn: "Literature",
+    image: "/subjects/safrut.jpg",
+  },
+  {
+    key: "math",
+    titleHe: "מתמטיקה",
+    titleEn: "Mathematics",
+    image: "/subjects/math.jpg",
+  },
+  {
+    key: "english",
+    titleHe: "אנגלית",
+    titleEn: "English",
+    image: "/subjects/english.jpg",
+  },
+  {
+    key: "history",
+    titleHe: "היסטוריה",
+    titleEn: "History",
+    image: "/subjects/history.jpg",
+  },
+  {
+    key: "geo",
+    titleHe: "גאוגרפיה",
+    titleEn: "Geography",
+    image: "/subjects/geo.jpg",
+  },
+  {
+    key: "science",
+    titleHe: "מדעים",
+    titleEn: "Science",
+    image: "/subjects/science.jpg",
+  },
+  {
+    key: "cs",
+    titleHe: "מחשבים",
+    titleEn: "Computer Science",
+    image: "/subjects/cs.jpg",
+  },
+  {
+    key: "sport",
+    titleHe: "חינוך גופני",
+    titleEn: "Physical Education",
+    image: "/subjects/sport.jpg",
+  },
+  {
+    key: "phys",
+    titleHe: "פיזיקה",
+    titleEn: "Physics",
+    image: "/subjects/phys.jpg",
+  },
+  {
+    key: "chem",
+    titleHe: "כימיה",
+      titleEn: "Chemistry",
+      image: "/subjects/chem.jpg",
+    },
+    {
+      key: "biology",
+      titleHe: "ביולוגיה",
+      titleEn: "Biology",
+      image: "/subjects/biology.avif",
+    },
+    {
+      key: "civics",
+      titleHe: "אזרחות",
+      titleEn: "Civics",
+      image: "/subjects/civics.jpg",
+    },
+    {
+      key: "art",
+      titleHe: "אמנות",
+      titleEn: "Art",
+      image: "/subjects/art.jpeg",
+    },
+  ];

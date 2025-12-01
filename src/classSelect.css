@@ -1,0 +1,40 @@
+.class-select-container {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.class-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 170px;
+}
+
+.class-label {
+  margin-bottom: 4px;
+  font-weight: 600;
+  color: #cbd5f5;
+  font-size: 0.9rem;
+}
+
+.class-select {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1.6px solid #1f2937;
+  background: #020617;
+  cursor: pointer;
+  font-size: 0.9rem;
+  outline: none;
+  transition: 0.15s;
+  color: #e5e7eb;
+}
+
+.class-select:hover {
+  border-color: #4f86ed;
+}
+
+.class-select:focus {
+  border-color: #4f86ed;
+  box-shadow: 0 0 0 2px rgba(79, 134, 237, 0.4);
+}

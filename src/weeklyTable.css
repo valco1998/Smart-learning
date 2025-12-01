@@ -1,0 +1,65 @@
+.weekly-table-wrapper {
+  margin-top: 10px;
+}
+
+.weekly-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #020617;
+  border: 1px solid #1f2937;
+}
+
+.weekly-table th {
+  background: linear-gradient(135deg, #4f86ed, #6366f1);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+.weekly-table td {
+  border: 1px solid #111827;
+  height: 100px;
+}
+
+.time-col {
+  background: #020617;
+  font-weight: 600;
+  width: 90px;
+  color: #e5e7eb;
+}
+
+.lesson-cell {
+  padding: 0;
+}
+
+.lesson-box {
+  width: 100%;
+  height: 100%;
+  background-size: cover !important;
+  background-position: center !important;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 8px;
+  color: #ffffff;
+}
+
+.lesson-title {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  backdrop-filter: blur(4px);
+}
+
+.empty-cell {
+  width: 100%;
+  height: 100%;
+  background: #020617;
+}
